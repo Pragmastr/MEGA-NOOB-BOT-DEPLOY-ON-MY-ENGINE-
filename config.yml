@@ -237,10 +237,10 @@ matchmaking:
     sexy:
       tc: 0+1
       rated: true
-    hot:
-      tc: 0+2
-      variant: chess960
-      rated: true
+    # hot:
+    #   tc: 0+2
+    #   variant: chess960
+    #   rated: true
     atom:
       tc: 0.5+0
       variant: atomic
