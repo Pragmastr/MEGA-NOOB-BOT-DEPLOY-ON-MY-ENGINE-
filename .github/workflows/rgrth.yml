@@ -2,9 +2,6 @@ name: Sync BotLi Python Files
 
 on:
   workflow_dispatch:  # Run manually
-  push:
-    branches:
-      - main
 
 jobs:
   sync:
